@@ -18,7 +18,7 @@ export default function ListingCard({ listing }: ListingCardProps) {
         </Link>
       </h2>
 
-      <ListingMetadata author={listing.author} createdAt={listing.createdAt} />
+      <ListingMetadata price={listing.price} createdAt={listing.createdAt} />
 
       <p className="text-slate-700">
         {listing.summary.length > 150

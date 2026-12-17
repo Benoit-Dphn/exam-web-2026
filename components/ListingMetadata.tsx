@@ -1,15 +1,15 @@
 type ListingMetadataProps = {
-  author: string;
+  price: string;
   createdAt: Date;
 };
 
 export default function ListingMetadata({
-  author,
+  price,
   createdAt,
 }: ListingMetadataProps) {
   return (
     <div className="space-y-1 text-sm text-slate-600">
-      <p>Auteur : {author}</p>
+      <p>Prix : {price}</p>
 
       <p>
         Ajouté le{" "}

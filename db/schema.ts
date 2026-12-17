@@ -5,7 +5,7 @@ export const listings = pgTable("listings", {
 
   title: varchar("title", { length: 255 }).notNull(),
 
-  author: varchar("author", { length: 255 }).notNull(),
+  price: varchar("price").notNull(),
 
   summary: text("summary").notNull(),
 

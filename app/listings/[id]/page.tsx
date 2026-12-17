@@ -44,7 +44,7 @@ export default async function ListingPage({ params }: ListingPageProps) {
 
       <h1 className="text-3xl font-bold">{listing.title}</h1>
 
-      <ListingMetadata author={listing.author} createdAt={listing.createdAt} />
+      <ListingMetadata price={listing.price} createdAt={listing.createdAt} />
 
       <section>
         <h2 className="mb-3 text-xl font-semibold">Description</h2>

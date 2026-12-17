@@ -8,12 +8,12 @@ import { redirect } from "next/navigation";
 
 export async function createListing(formData: FormData) {
   const title = String(formData.get("title") ?? "");
-  const author = String(formData.get("author") ?? "");
+  const price = String(formData.get("price") ?? "");
   const summary = String(formData.get("summary") ?? "");
 
   await db.insert(listings).values({
     title,
-    author,
+    price,
     summary,
   });
 
@@ -23,14 +23,14 @@ export async function createListing(formData: FormData) {
 
 export async function updateListing(id: number, formData: FormData) {
   const title = String(formData.get("title") ?? "");
-  const author = String(formData.get("author") ?? "");
+  const price = String(formData.get("price") ?? "");
   const summary = String(formData.get("summary") ?? "");
 
   await db
     .update(listings)
     .set({
       title,
-      author,
+      price,
       summary,
     })
     .where(eq(listings.id, id));

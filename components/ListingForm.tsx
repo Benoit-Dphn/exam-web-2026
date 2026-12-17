@@ -29,17 +29,16 @@ export default function ListingForm({ listing, action }: ListingFormProps) {
       </div>
 
       <div>
-        <label htmlFor="author" className="mb-2 block font-semibold">
-          Auteur
+        <label htmlFor="price" className="mb-2 block font-semibold">
+          Prix
         </label>
 
         <input
-          id="author"
-          name="author"
+          id="price"
+          name="price"
           type="text"
           required
-          maxLength={255}
-          defaultValue={listing?.author ?? ""}
+          defaultValue={listing?.price ?? ""}
           className="w-full rounded-lg border border-slate-300 p-3"
         />
       </div>
